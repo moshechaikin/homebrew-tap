@@ -1,8 +1,8 @@
 class SmartOneg < Formula
   desc "The Ultimate Shabbos & Yom Tov Smart Home Automation App"
   homepage "https://smartoneg.com"
-  url "https://github.com/moshechaikin/smart-oneg/archive/refs/tags/v1.1.0.tar.gz"
-  sha256 "9fd39a8e314ba59100e58759118b62b3ff8ec3ce0362c5377c94f90216b602bf"
+  url "https://github.com/moshechaikin/smart-oneg/archive/refs/tags/v2.0.0.tar.gz"
+  sha256 "ad924f5e8fd75ddca4a1979d8e12b64570f3fd523b58c5e37c2502da00bc9fd1"
   license "ISC"
 
   depends_on "node@22"
